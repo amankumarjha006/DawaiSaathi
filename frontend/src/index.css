@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ds-canvas: #F7F4EE;
+  --ds-surface: #FDFCF9;
+  --ds-inset: #F3EFE6;
+  --ds-backdrop: #EAE5DC;
+  --ds-primary: #2B5B3E;
+  --ds-primary-hover: #1E422C;
+  --ds-primary-tint: #EEF4EF;
+  --ds-ink: #111827;
+  --ds-ink-muted: #4B5563;
+  --ds-border: #DDD6CA;
+  --ds-morning-bg: #FFF8EB;
+  --ds-morning-ink: #92400E;
+  --ds-night-bg: #F5EFFA;
+  --ds-night-ink: #6B21A8;
+  --ds-success: #047857;
+  --ds-warning: #B45309;
+  --ds-danger: #B91C1C;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--ds-canvas);
+  color: var(--ds-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #DCEAD9;
+  color: #111827;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--ds-primary);
+  outline-offset: 2px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CFC7BA;
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
